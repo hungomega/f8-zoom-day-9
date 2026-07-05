@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Xây dựng giao diện Bảng</title>
+        <link rel="stylesheet" href="./reset.css" />
+        <link rel="stylesheet" href="./css/style2.css" />
+    </head>
+    <body>
+        <!-- làm 18 hàng x 18 cột xong gộp lại với nhau -->
+        <div class="container">
+            <table class="table" cellpadding="0">
+                <thead>
+                    <!-- table heading -->
+                    <tr>
+                        <th colspan="10" class="heading">
+                            <h2>Table A(2b)</h2>
+                            <h2>
+                                Attributable Ownership Interest by Ethnicity
+                            </h2>
+                            <p>
+                                Stations with One or More Attributable Persons
+                            </p>
+                            <h2>
+                                Full Power Commercial Television Stations - 2013
+                            </h2>
+                        </th>
+                    </tr>
+                </thead>
+                <!-- làm hàng -->
+                <tbody>
+                    <!-- Header cấp 2 -->
+                    <tr>
+                        <th rowspan="3" colspan="2">Ethnicity</th>
+                        <th colspan="8">
+                            No. of Stations and Percent of Total
+                        </th>
+                    </tr>
+
+                    <!-- Header cấp 3 -->
+                    <tr>
+                        <th colspan="2">Nationally</th>
+                        <th colspan="2">Nielsen<br />DMA 1-50</th>
+                        <th colspan="2">DMA<br />51-100</th>
+                        <th colspan="2">DMA<br />101+</th>
+                    </tr>
+
+                    <!-- Header cấp 4 -->
+                    <tr>
+                        <th>No.</th>
+                        <th>%</th>
+                        <th>No.</th>
+                        <th>%</th>
+                        <th>No.</th>
+                        <th>%</th>
+                        <th>No.</th>
+                        <th>%</th>
+                    </tr>
+
+                    <!-- Hispanic -->
+                    <tr>
+                        <th rowspan="3">Hispanic or Latino</th>
+                        <td>Female</td>
+                        <td>96</td>
+                        <td>7.7</td>
+                        <td>69</td>
+                        <td>14.8</td>
+                        <td>9</td>
+                        <td>2.7</td>
+                        <td>18</td>
+                        <td>4.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Male</td>
+                        <td>274</td>
+                        <td>22.1</td>
+                        <td>153</td>
+                        <td>32.9</td>
+                        <td>56</td>
+                        <td>17.0</td>
+                        <td>65</td>
+                        <td>14.6</td>
+                    </tr>
+
+                    <tr>
+                        <th>Total</th>
+                        <th>322</th>
+                        <th>26.0</th>
+                        <th>189</th>
+                        <th>40.6</th>
+                        <th>64</th>
+                        <th>19.4</th>
+                        <th>69</th>
+                        <th>15.5</th>
+                    </tr>
+
+                    <!-- Non Hispanic -->
+                    <tr>
+                        <th rowspan="3">Non-Hispanic or Latino</th>
+                        <td>Female</td>
+                        <td>984</td>
+                        <td>79.4</td>
+                        <td>404</td>
+                        <td>86.9</td>
+                        <td>273</td>
+                        <td>82.7</td>
+                        <td>307</td>
+                        <td>69.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Male</td>
+                        <td>1201</td>
+                        <td>96.9</td>
+                        <td>458</td>
+                        <td>98.5</td>
+                        <td>327</td>
+                        <td>99.1</td>
+                        <td>416</td>
+                        <td>93.7</td>
+                    </tr>
+
+                    <tr>
+                        <th>Total</th>
+                        <th>1210</th>
+                        <th>97.7</th>
+                        <th>460</th>
+                        <th>98.9</th>
+                        <th>329</th>
+                        <th>99.7</th>
+                        <th>421</th>
+                        <th>94.8</th>
+                    </tr>
+
+                    <!-- Summary -->
+                    <tr>
+                        <th colspan="2">Total stations</th>
+                        <th>1239</th>
+                        <th>100%</th>
+                        <th>465</th>
+                        <th>100%</th>
+                        <th>330</th>
+                        <th>100%</th>
+                        <th>444</th>
+                        <th>100%</th>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Insufficient data</th>
+                        <td>147</td>
+                        <td>---</td>
+                        <td>75</td>
+                        <td>---</td>
+                        <td>30</td>
+                        <td>---</td>
+                        <td>42</td>
+                        <td>---</td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Stations not filed</th>
+                        <td>1</td>
+                        <td>---</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>---</td>
+                        <td>1</td>
+                        <td>---</td>
+                        <td>---</td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">All licensed stations</th>
+                        <th>1387</th>
+                        <th>---</th>
+                        <th>540</th>
+                        <th>---</th>
+                        <th>360</th>
+                        <th>---</th>
+                        <th>487</th>
+                        <th>---</th>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
