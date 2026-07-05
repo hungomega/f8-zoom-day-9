@@ -14,21 +14,81 @@ body {
     background-color: #fff;
     display: flex;
     justify-content: center;
-    padding: 40px 20px;  
+    padding: 40px 20px;
     line-height: 1.5;
 }
 .table {
     border-collapse: collapse;
+
 }
 .table th {
     font-weight: bold;
     background-color: #dadada;
 }
-.table th ,
+
+.table th,
 .table td {
     padding: 10px;
-    border: 1px solid #dadada;
+    border: 1px solid #ccc;
     height: 30px;
-    /* border-right: 1px solid #dadada; */
     line-height: 30px;
-}  
+
+    
+}
+.avatar-text {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+}
+.avatar {
+    width: 30px;
+    height: 30px;
+
+    padding: 10px;
+}
+
+.avatar-text i {
+    position: absolute;
+    top: 26px;
+    left: 30px;
+
+    width: 14px;
+    height: 15px;
+
+    background-color: #fff;
+    color: blue;
+    font-size: 14px;
+    border-radius: 50%;
+}
+.table .active {
+    
+    background-color: #b1cdba;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #00ff04;
+    justify-content: center;
+    /* text-align: center;
+    align-items: center; */
+}
+.table .Not-Found {
+    padding: 5px 10px;
+    color: #e6e600;
+    background-color: #afb38d;
+    border-radius: 5px;
+}
+.table .right {
+    text-align: right;
+}
+.table .left {
+    text-align: left;
+}
+.table .center {
+    text-align: center;
+}
+.table tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+.table tbody tr:hover {
+    background-color: #e9ecef;
+    filter: brightness(1.05);
+}
